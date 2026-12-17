@@ -1,0 +1,14 @@
+{
+  "name": "uas-bucket-storage",
+  "version": "1.0.0",
+  "description": "Aplikasi simulasi Bucket Storage untuk UAS Cloud Computing",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "node api/index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "@vercel/blob": "^0.27.0"
+  }
+}

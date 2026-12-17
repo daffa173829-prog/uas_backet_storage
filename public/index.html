@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bucket Storage - UAS Cloud Computing</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="layout">
+    <!-- Sidebar Kiri -->
+    <aside class="sidebar">
+      <h1 class="brand">Bucket Storage</h1>
+      <button id="btnCreateBucket" class="btn-create">Buat bucket</button>
+      <ul id="bucketList" class="bucket-list"></ul>
+      <div id="storageFooter" class="storage-footer">Total terpakai: 0 B di 0 bucket</div>
+    </aside>
+
+    <!-- Panel Kanan -->
+    <main class="main">
+      <header class="topbar">
+        <div id="breadcrumb" class="breadcrumb">Pilih bucket</div>
+        <div class="actions">
+          <input
+            type="text"
+            id="searchInput"
+            class="search-input"
+            placeholder="Cari nama..."
+          />
+          <label style="font-size:12px;color:#4b5563;display:flex;align-items:center;gap:4px;cursor:pointer;">
+            <input type="checkbox" id="searchAll" /> Semua bucket
+          </label>
+          <button id="btnNewFolder" class="btn">Folder baru</button>
+          <button id="btnUpload" class="btn btn-primary">Unggah file</button>
+          <input
+            type="file"
+            id="fileInput"
+            multiple
+            accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png"
+            hidden
+          />
+          <button id="btnDeleteBucket" class="btn btn-danger">Hapus bucket</button>
+        </div>
+      </header>
+
+      <section id="dropZone" class="drop-zone">
+        Seret file ke sini untuk mengunggah ke <strong id="dropTarget">-</strong>
+      </section>
+
+      <section id="itemContainer" class="item-container">
+        <p class="empty-text">Memuat data...</p>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
